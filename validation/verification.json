@@ -1,0 +1,150 @@
+{
+  "archive": {
+    "13": {
+      "extremal_N": {
+        "K1_max": 101384,
+        "K1_min": 990990,
+        "K3_max": 668610,
+        "K3_min": 990990,
+        "K5_max": 990990,
+        "K5_min": 100094,
+        "K7_max": 990990,
+        "K7_min": 100094
+      },
+      "max_depth": 7,
+      "rows": 450001,
+      "selected_rows": 15020,
+      "sha256": "49096e8b0e2fa311108198fccc4bbf4acee8046be45d30565c82256dc2d3c68c",
+      "stats": {
+        "1": [
+          0,
+          450001,
+          -133766,
+          -1162
+        ],
+        "3": [
+          306938,
+          143063,
+          -8388,
+          7534
+        ],
+        "5": [
+          450001,
+          0,
+          1123,
+          29818
+        ],
+        "7": [
+          450001,
+          0,
+          1125,
+          31068
+        ]
+      },
+      "stratified_rows": 15015,
+      "targeted_inputs": [
+        100094,
+        101384,
+        121260,
+        668610,
+        990990
+      ]
+    },
+    "31": {
+      "extremal_N": {
+        "K1_max": 121260,
+        "K1_min": 990990,
+        "K3_max": 990990,
+        "K3_min": 100094,
+        "K5_max": 990990,
+        "K5_min": 100094,
+        "K7_max": 990990,
+        "K7_min": 100094
+      },
+      "max_depth": 6,
+      "rows": 450001,
+      "selected_rows": 15020,
+      "sha256": "627b7c30f2f8f66d0ddc5d960bda8c807319d602cd874549b0cf16287c61bb0d",
+      "stats": {
+        "1": [
+          31653,
+          418348,
+          -30150,
+          950
+        ],
+        "3": [
+          450001,
+          0,
+          1111,
+          25036
+        ],
+        "5": [
+          450001,
+          0,
+          1125,
+          31012
+        ],
+        "7": [
+          450001,
+          0,
+          1125,
+          31068
+        ]
+      },
+      "stratified_rows": 15015,
+      "targeted_inputs": [
+        100094,
+        101384,
+        121260,
+        668610,
+        990990
+      ]
+    }
+  },
+  "elapsed_seconds": 58.81247250900003,
+  "environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "finite": {
+    "sanity_cases": 4501,
+    "sanity_minimum_K1": 28,
+    "single": {
+      "LP": "27268/3",
+      "histogram": [
+        10764,
+        16132,
+        8754,
+        4504,
+        844,
+        256,
+        18
+      ],
+      "lower_sums": [
+        -10644,
+        8716,
+        10746,
+        10764
+      ]
+    },
+    "small_crt_cases": 111
+  },
+  "mismatches": 0,
+  "modulus": 30030,
+  "numerically_recomputed_rows": 30040,
+  "seed": 20261128,
+  "source_sha256": {
+    "extended_diagnostics.py": "59a1def472534199a4f9ae35b8a095e000a0a1ed205c406cd528c30d4024f2a5",
+    "generate_validation.py": "23996b0a4ee84931ef1a5926e86f9c51022737c29d7c952114f1a8bc4128fadb",
+    "minorant_lab.py": "0f4028032f11abd355e17eebd0c51acadb46eadb6ef3ade0a606de50f9585950",
+    "validate_full_batch.py": "e4646918fb06cae462aa31a1a38752ed8a62d0454736e473a19118c6e894757d",
+    "verify.py": "deec2f2376de90abcf88d323fbc49a4f74676b29ae2c697f8971024fdc493995",
+    "verify_v15.py": "1cbc9ec277a1ee1c3e49dcaf4368f63be9dbe99d184c32a127685ce3da5c5fce"
+  },
+  "status": "PASS",
+  "workers": 4
+}

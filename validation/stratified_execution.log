@@ -1,0 +1,9 @@
+y=13: 450001 structural checks; 15020 selected for replay
+y=31: 450001 structural checks; 15020 selected for replay
+Replayed 5000/30040
+Replayed 10000/30040
+Replayed 15000/30040
+Replayed 20000/30040
+Replayed 25000/30040
+Replayed 30000/30040
+PASS: 30040 numerical row replays

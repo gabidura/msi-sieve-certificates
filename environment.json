@@ -1,0 +1,28 @@
+{
+  "logical_cpus": 5,
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "workers": 4,
+  "compiler_version": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "compile_command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-pthread",
+    "-march=native",
+    "/mnt/data/Paper_V_v16/code/factor_pair_verify.cpp",
+    "-o",
+    "/mnt/data/factor_run/verified/factor_pair_verify"
+  ],
+  "python_replay_environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  }
+}

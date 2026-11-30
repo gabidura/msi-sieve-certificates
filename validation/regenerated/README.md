@@ -1,0 +1,1 @@
+The two full regenerated C++ CSVs from v16 were compared byte-for-byte with the original data in v17 and then removed as redundant. SHA256SUMS lists the retained original paths, whose digests equal those of the removed outputs. The original v16 execution evidence is in ../factor_pair_validation.json. Run the compiled replay to regenerate the files locally.

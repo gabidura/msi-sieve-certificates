@@ -1,0 +1,13 @@
+{
+  "scope": "Editorial and archival verification only; no numerical replay executed in v17",
+  "unchanged_code_data_and_provenance_files": 28,
+  "unchanged_preexisting_v16_theorem_and_proof_blocks": 70,
+  "frozen_v15_threshold_statement_and_proof_text_verified": true,
+  "new_proposition": "10.6",
+  "pdf_pages": 24,
+  "latex_passes": 2,
+  "latex_warnings_or_overfull_underfull_boxes": false,
+  "visual_review": "All 24 pages rendered and montage inspected; changed pages reviewed separately.",
+  "removed_duplicate_full_csvs_byte_identical": true,
+  "previous_validation_reports_preserved": true
+}

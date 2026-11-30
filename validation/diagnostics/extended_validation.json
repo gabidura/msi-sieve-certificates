@@ -1,0 +1,70 @@
+{
+  "archive_byte_equality": {
+    "calibration.csv": true,
+    "crt_checks.json": true,
+    "extended_diagnostics.csv": true,
+    "signed_diagnostics.csv": true
+  },
+  "calibration_rows": 7,
+  "command": [
+    "code/generate_validation.py",
+    "--out",
+    "validation/diagnostics"
+  ],
+  "elapsed_seconds": 41.057065013000056,
+  "environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "extended_rows": 7,
+  "large_crt_cases": 2,
+  "large_crt_divisors": 5012,
+  "reference_selected_certificates_equal_count_due_to_degree": 96,
+  "reference_selected_rows": 124,
+  "segmented_vs_histogram_cases": [
+    {
+      "N": 100002,
+      "block": 4096,
+      "y": 13
+    },
+    {
+      "N": 100002,
+      "block": 8192,
+      "y": 31
+    },
+    {
+      "N": 200004,
+      "block": 8192,
+      "y": 13
+    },
+    {
+      "N": 200004,
+      "block": 16384,
+      "y": 31
+    },
+    {
+      "N": 1000000,
+      "block": 65536,
+      "y": 31
+    },
+    {
+      "N": 1000000,
+      "block": 2000000,
+      "y": 31
+    }
+  ],
+  "signed_rows": 556,
+  "source_sha256": {
+    "extended_diagnostics.py": "59a1def472534199a4f9ae35b8a095e000a0a1ed205c406cd528c30d4024f2a5",
+    "generate_validation.py": "23996b0a4ee84931ef1a5926e86f9c51022737c29d7c952114f1a8bc4128fadb",
+    "minorant_lab.py": "0f4028032f11abd355e17eebd0c51acadb46eadb6ef3ade0a606de50f9585950",
+    "validate_full_batch.py": "e4646918fb06cae462aa31a1a38752ed8a62d0454736e473a19118c6e894757d",
+    "verify.py": "deec2f2376de90abcf88d323fbc49a4f74676b29ae2c697f8971024fdc493995",
+    "verify_v15.py": "1cbc9ec277a1ee1c3e49dcaf4368f63be9dbe99d184c32a127685ce3da5c5fce"
+  },
+  "status": "PASS"
+}

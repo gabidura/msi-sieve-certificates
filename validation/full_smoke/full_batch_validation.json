@@ -1,0 +1,160 @@
+{
+  "batches": {
+    "13": {
+      "byte_identical_to_full_archive": false,
+      "mismatches": 0,
+      "original_sha256": "49096e8b0e2fa311108198fccc4bbf4acee8046be45d30565c82256dc2d3c68c",
+      "regenerated_sha256": "79f754da9faf26c3444f1280ce61f03268eaf9b7a87f0bc55f6323c02d1ebb3a",
+      "rows_compared": 11
+    },
+    "31": {
+      "byte_identical_to_full_archive": false,
+      "mismatches": 0,
+      "original_sha256": "627b7c30f2f8f66d0ddc5d960bda8c807319d602cd874549b0cf16287c61bb0d",
+      "regenerated_sha256": "a4ae4352b4d3b315e82761112e57694db358bfef8b983165e3158f9aea801ed2",
+      "rows_compared": 11
+    }
+  },
+  "chunk_rows": 5,
+  "command": [
+    "code/validate_full_batch.py",
+    "--start",
+    "100000",
+    "--stop",
+    "100020",
+    "--workers",
+    "2",
+    "--chunk-rows",
+    "5",
+    "--out",
+    "validation/full_smoke"
+  ],
+  "elapsed_seconds_this_run": 1.1575244830000884,
+  "environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "first": 100000,
+  "full_range": false,
+  "last": 100020,
+  "mismatches": 0,
+  "rows_compared": 22,
+  "shard_records": [
+    {
+      "elapsed_seconds": 0.0406531509999013,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100000,
+      "identity": "3a8c44e29dbff332ec5341bc4a64e494d1ae1f3d23a915d9faf1febebedefd7b",
+      "last": 100008,
+      "rows": 5,
+      "sha256": "9de78c7220fbed82501a37864bbd9ef7ec3c796c466b8c231383f7b9dd77d88c",
+      "y": 13
+    },
+    {
+      "elapsed_seconds": 0.0337459840000065,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100010,
+      "identity": "3a8c44e29dbff332ec5341bc4a64e494d1ae1f3d23a915d9faf1febebedefd7b",
+      "last": 100018,
+      "rows": 5,
+      "sha256": "69cc3a340479603168a7c25dade0acd80054818de6baca9a14904763f291e4de",
+      "y": 13
+    },
+    {
+      "elapsed_seconds": 0.004687161999981981,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100020,
+      "identity": "3a8c44e29dbff332ec5341bc4a64e494d1ae1f3d23a915d9faf1febebedefd7b",
+      "last": 100020,
+      "rows": 1,
+      "sha256": "1897d711d9f8d640fa34b1d2159ba07e14638c39f904e38d1f5c20330abb2f7f",
+      "y": 13
+    },
+    {
+      "elapsed_seconds": 0.00942626299990934,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100000,
+      "identity": "c918a1c374a63abc7c9f41cc8e58f7f7db4c81fb3dc3a9dffeb040fb81760f9e",
+      "last": 100008,
+      "rows": 5,
+      "sha256": "4442f723e3c34c8733027e1ddc175a528a8951616081944ffbe5b46ec59ed421",
+      "y": 31
+    },
+    {
+      "elapsed_seconds": 0.009974131999911151,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100010,
+      "identity": "c918a1c374a63abc7c9f41cc8e58f7f7db4c81fb3dc3a9dffeb040fb81760f9e",
+      "last": 100018,
+      "rows": 5,
+      "sha256": "5626381e5344b61d8fc85080189a7b604af1965d51f461e561d46fb1ecd660b1",
+      "y": 31
+    },
+    {
+      "elapsed_seconds": 0.0010509580000643837,
+      "environment": {
+        "logical_cpus": 5,
+        "machine": "x86_64",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "processor": "",
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+      },
+      "first": 100020,
+      "identity": "c918a1c374a63abc7c9f41cc8e58f7f7db4c81fb3dc3a9dffeb040fb81760f9e",
+      "last": 100020,
+      "rows": 1,
+      "sha256": "793e6e0ea24018ed433abf86e2ed8dfa3f7d3d60c5b9fa77632c6dddf969d269",
+      "y": 31
+    }
+  ],
+  "source_sha256": {
+    "extended_diagnostics.py": "59a1def472534199a4f9ae35b8a095e000a0a1ed205c406cd528c30d4024f2a5",
+    "generate_validation.py": "23996b0a4ee84931ef1a5926e86f9c51022737c29d7c952114f1a8bc4128fadb",
+    "minorant_lab.py": "0f4028032f11abd355e17eebd0c51acadb46eadb6ef3ade0a606de50f9585950",
+    "validate_full_batch.py": "e4646918fb06cae462aa31a1a38752ed8a62d0454736e473a19118c6e894757d",
+    "verify.py": "deec2f2376de90abcf88d323fbc49a4f74676b29ae2c697f8971024fdc493995",
+    "verify_v15.py": "1cbc9ec277a1ee1c3e49dcaf4368f63be9dbe99d184c32a127685ce3da5c5fce"
+  },
+  "status": "SMOKE_PASS",
+  "workers": 2
+}

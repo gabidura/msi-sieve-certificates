@@ -1,0 +1,48 @@
+[
+  {
+    "N": 100002,
+    "y": 13,
+    "z": 316,
+    "divisors_evaluated": 1771,
+    "CRT_moments": [
+      11790,
+      15976,
+      10120
+    ],
+    "direct_moments": [
+      11790,
+      15976,
+      10120
+    ],
+    "selected_intersections": {
+      "1": 11790,
+      "17": 1390,
+      "323": 140,
+      "667": 76
+    },
+    "status": "PASS"
+  },
+  {
+    "N": 200004,
+    "y": 13,
+    "z": 447,
+    "divisors_evaluated": 3241,
+    "CRT_moments": [
+      23624,
+      34570,
+      24188
+    ],
+    "direct_moments": [
+      23624,
+      34570,
+      24188
+    ],
+    "selected_intersections": {
+      "1": 23624,
+      "17": 2782,
+      "323": 292,
+      "667": 144
+    },
+    "status": "PASS"
+  }
+]

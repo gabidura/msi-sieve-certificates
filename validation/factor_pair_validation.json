@@ -1,0 +1,60 @@
+{
+  "batches": {
+    "13": {
+      "byte_identical_to_full_archive": true,
+      "mismatches": 0,
+      "original_sha256": "49096e8b0e2fa311108198fccc4bbf4acee8046be45d30565c82256dc2d3c68c",
+      "regenerated_sha256": "49096e8b0e2fa311108198fccc4bbf4acee8046be45d30565c82256dc2d3c68c",
+      "rows_compared": 450001
+    },
+    "31": {
+      "byte_identical_to_full_archive": true,
+      "mismatches": 0,
+      "original_sha256": "627b7c30f2f8f66d0ddc5d960bda8c807319d602cd874549b0cf16287c61bb0d",
+      "regenerated_sha256": "627b7c30f2f8f66d0ddc5d960bda8c807319d602cd874549b0cf16287c61bb0d",
+      "rows_compared": 450001
+    }
+  },
+  "binary_sha256": "85ded8b8c5211248cfccee1c8bf1415ba880153983e0a22a6c0d4ff44ea43344",
+  "comparison_source_sha256": {
+    "validate_full_batch.py": "e4646918fb06cae462aa31a1a38752ed8a62d0454736e473a19118c6e894757d",
+    "verify.py": "deec2f2376de90abcf88d323fbc49a4f74676b29ae2c697f8971024fdc493995"
+  },
+  "compile_command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-pthread",
+    "-march=native",
+    "/mnt/data/Paper_V_v16/code/factor_pair_verify.cpp",
+    "-o",
+    "/mnt/data/factor_run/verified/factor_pair_verify"
+  ],
+  "compiler_version": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "elapsed_seconds": 35.733319693,
+  "environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "execution_command": [
+    "/mnt/data/factor_run/verified/factor_pair_verify",
+    "100000",
+    "1000000",
+    "4",
+    "/mnt/data/factor_run/verified"
+  ],
+  "first": 100000,
+  "full_range": true,
+  "last": 1000000,
+  "method": "separate-coordinate factor counts, wheel enumeration, shared-prime correction",
+  "mismatches": 0,
+  "program_output": "Generated 900002 rows in 26.7819 seconds",
+  "rows_compared": 900002,
+  "source_sha256": "7e432fafccaea524ab2261fc70738c8198722aac9530c910d6d1177a253717af",
+  "status": "PASS",
+  "workers": 4
+}

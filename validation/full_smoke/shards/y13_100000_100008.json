@@ -1,0 +1,17 @@
+{
+  "elapsed_seconds": 0.0406531509999013,
+  "environment": {
+    "logical_cpus": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "first": 100000,
+  "identity": "3a8c44e29dbff332ec5341bc4a64e494d1ae1f3d23a915d9faf1febebedefd7b",
+  "last": 100008,
+  "rows": 5,
+  "sha256": "9de78c7220fbed82501a37864bbd9ef7ec3c796c466b8c231383f7b9dd77d88c",
+  "y": 13
+}

@@ -1,0 +1,63 @@
+{
+  "version": "v18",
+  "build": "pdflatex, two passes, no warnings or overfull/underfull boxes",
+  "pages": 28,
+  "visual_check": "All pages rendered; montage and new-section page inspection.",
+  "previous_mathematical_blocks": {
+    "theorem": {
+      "previous_count": 6,
+      "unchanged_verbatim": 6,
+      "label_only_changes": []
+    },
+    "proposition": {
+      "previous_count": 10,
+      "unchanged_verbatim": 9,
+      "label_only_changes": [
+        "\\begin{proposition}[Additive-ladder admissibility]"
+      ]
+    },
+    "corollary": {
+      "previous_count": 6,
+      "unchanged_verbatim": 6,
+      "label_only_changes": []
+    },
+    "lemma": {
+      "previous_count": 1,
+      "unchanged_verbatim": 1,
+      "label_only_changes": []
+    },
+    "definition": {
+      "previous_count": 9,
+      "unchanged_verbatim": 9,
+      "label_only_changes": []
+    },
+    "conjecture": {
+      "previous_count": 2,
+      "unchanged_verbatim": 2,
+      "label_only_changes": []
+    },
+    "proof": {
+      "previous_count": 22,
+      "unchanged_verbatim": 22,
+      "label_only_changes": []
+    }
+  },
+  "unchanged_file_counts": {
+    "code": 7,
+    "data": 7,
+    "scripts": 10,
+    "validation": 30
+  },
+  "v17_source_sha256": "51e8112557dcc952580b4ee01d14f44f5c9f605bc4a3ddccf160333cfb6e214b",
+  "v18_source_sha256": "b15f8847159c27e582cd79eb4ac879412d2b08c02f3cd9181bb3928c8fc6e981",
+  "v18_pdf_sha256": "f9e13210187fc9bd114765c8aed3a3c9c3dd9ff5bf10b2e53058265b993f0f41",
+  "new_numerical_replay": false,
+  "new_specialist_review": false,
+  "classical_input": "Vaughan (1997), Theorems 3.4 and 3.7; searchable second-edition text checked for 3.7.",
+  "limitations": [
+    "No independent full mathematical review or priority certification.",
+    "No explicit effective N0 for higher-rung certificate performance.",
+    "No power-saving exceptional-set result for log-log-degree certificates.",
+    "The proposed separate explicit Helfgott interior corollary is not included in this release; the new subsection uses Vaughan as requested."
+  ]
+}
